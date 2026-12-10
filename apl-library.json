@@ -3,7 +3,7 @@
  "package": "py_builder_signing_sdk",
  "version": "1.0.0",
  "title": "مكتبة py_builder_signing_sdk للغة APL",
- "description": "مكتبة py_builder_signing_sdk للغة APL. كلمات عربية للغة APL تلف حزمة py_builder_signing_sdk.",
+ "description": "توقيع الحزم والطلبات بأسماء عربية: الإعدادات والمساعدات.",
  "entry": "py_builder_signing_sdk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
